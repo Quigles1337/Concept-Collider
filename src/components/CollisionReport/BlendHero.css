@@ -1,0 +1,111 @@
+.blend-hero {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--bg-secondary) 100%);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  border: 1px solid var(--border-color);
+}
+
+.blend-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.blend-name {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+  background: var(--gradient-2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.blend-description {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2xl);
+  text-align: center;
+}
+
+.blend-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.blend-properties,
+.blend-dynamics {
+  background: var(--surface-elevated);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+}
+
+.blend-properties h4,
+.blend-dynamics h4,
+.blend-paradoxes h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.blend-properties ul,
+.blend-dynamics ul,
+.blend-paradoxes ul {
+  list-style: none;
+}
+
+.blend-properties li,
+.blend-dynamics li,
+.blend-paradoxes li {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  padding: var(--space-xs) 0;
+  padding-left: var(--space-md);
+  position: relative;
+}
+
+.blend-properties li::before,
+.blend-dynamics li::before {
+  content: '◈';
+  position: absolute;
+  left: 0;
+  color: var(--accent-primary);
+  font-size: 0.6rem;
+}
+
+.blend-paradoxes {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(99, 102, 241, 0.1) 100%);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.blend-paradoxes li::before {
+  content: '⟲';
+  position: absolute;
+  left: 0;
+  color: var(--accent-secondary);
+}
+
+@media (max-width: 768px) {
+  .blend-hero {
+    padding: var(--space-lg);
+  }
+
+  .blend-name {
+    font-size: 1.75rem;
+  }
+
+  .blend-description {
+    font-size: 1rem;
+  }
+}

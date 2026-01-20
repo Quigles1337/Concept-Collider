@@ -1,0 +1,124 @@
+.collision-report {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.report-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-xl);
+  background: rgba(10, 10, 15, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.back-button {
+  padding: var(--space-sm) var(--space-md);
+  font-size: 0.9rem;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.back-button:hover {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+.collision-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.concept-badge {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--text-primary);
+}
+
+.collision-symbol {
+  font-size: 1.2rem;
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Section Navigation */
+.section-nav {
+  display: flex;
+  gap: var(--space-xs);
+  padding: var(--space-md) var(--space-xl);
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  overflow-x: auto;
+}
+
+.section-tab {
+  padding: var(--space-sm) var(--space-md);
+  font-size: 0.85rem;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.section-tab:hover {
+  color: var(--text-secondary);
+  background: var(--surface);
+}
+
+.section-tab.active {
+  color: var(--text-primary);
+  background: var(--surface-elevated);
+}
+
+/* Report Content */
+.report-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xl);
+}
+
+/* Section Titles */
+.section-title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.section-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-xl);
+}
+
+@media (max-width: 768px) {
+  .report-header {
+    flex-direction: column;
+    gap: var(--space-md);
+    padding: var(--space-md);
+  }
+
+  .section-nav {
+    padding: var(--space-sm);
+  }
+
+  .report-content {
+    padding: var(--space-md);
+  }
+}
